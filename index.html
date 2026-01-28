@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helvetica: A Classic Typeface</title>
+  <style>
+  :root {
+    --green-dark: #0f3d2e;
+    --green-main: #1f7a5c;
+    --green-light: #e6f4ef;
+    --green-accent: #3fbf9b;
+    --gray-text: #2b2b2b;
+  }
+
+  body {
+    margin: 0;
+    font-family:  Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    background-color: var(--green-light);
+    color: var(--gray-text);
+  }
+
+  div {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  header {
+    text-align: center;
+    padding: 3.5rem 2rem;
+    background-color: var(--green-dark);
+    color: white;
+    border-radius: 18px;
+    margin-bottom: 3.5rem;
+  }
+
+  header h1 {
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    letter-spacing: -0.03em;
+    margin-bottom: 0.6rem;
+  }
+
+  header p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    margin: 0;
+  }
+
+  section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-bottom: 3.5rem;
+  }
+
+  @media (min-width: 768px) {
+    section {
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+  }
+
+  article {
+    background: white;
+    padding: 2.75rem;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+  }
+
+  article h2 {
+    font-size: 1.9rem;
+    margin-top: 0;
+    margin-bottom: 1.3rem;
+    color: var(--green-dark);
+    letter-spacing: -0.015em;
+  }
+
+  article p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+  }
+
+  .specimen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+ 	padding: 2.75rem;
+  	gap: 2rem;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    border-top: 8px solid var(--green-main);
+  }
+
+  .specimen h3 {
+    font-size: 2.7rem;
+    margin: 0;
+    letter-spacing: -0.025em;
+    color: var(--green-dark);
+  }
+
+  .specimen .alphabet {
+	font-size: 1.2rem;
+	letter-spacing: 0.1em;
+	color: #444;
+	line-height: 1.6;
+	font-family: Helvetica, Arial, sans-serif;
+  }
+
+  .specimen .example {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--green-main);
+	  font-family: Helvetica;
+  }
+	  
+.specimen img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  footer {
+    background-color: var(--green-dark);
+    color: white;
+    padding: 3rem 2.5rem;
+    border-radius: 18px;
+  }
+
+  footer h3 {
+    margin-top: 0;
+    font-size: 1.3rem;
+    letter-spacing: 0.03em;
+  }
+
+  footer ul {
+    padding-left: 1.2rem;
+    margin-bottom: 1.8rem;
+  }
+
+  footer li {
+    margin-bottom: 0.7rem;
+    line-height: 1.6;
+  }
+
+  footer a {
+    color: #d8fff2;
+    text-decoration: underline;
+  }
+
+  footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+  }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Helvetica</h1>
+      <p>A modern classic in typography</p>
+    </header>
+
+    <section>
+      <article>
+        <h2>About the Typeface</h2>
+        <p>Helvetica is one of the most widely used and recognizable typefaces in the world. Designed in 1957 by Swiss type designers Max Miedinger and Eduard Hoffmann, Helvetica was created at the Haas Type Foundry in Münchenstein, Switzerland. Originally named Neue Haas Grotesk, it was later renamed “Helvetica,” derived from the Latin name for Switzerland, Helvetia, to reflect its national identity and global ambitions.</p>
+
+        <p>The design of Helvetica is rooted in the Swiss Style (also known as the International Typographic Style), which emphasizes clarity, objectivity, and visual neutrality. Helvetica’s uniform stroke widths, clean terminals, and balanced proportions make it exceptionally legible across a wide range of sizes and contexts. Rather than expressing personality or emotion, the typeface aims to let the content speak for itself.</p>
+
+        <p>Throughout the second half of the twentieth century, Helvetica became the default typeface for corporate identity, transportation systems, and public signage. Major brands such as American Airlines, Panasonic, and Jeep adopted Helvetica for its professionalism and neutrality. It was also used extensively in subway systems, including the New York City Subway, where clarity and quick readability are essential.</p>
+
+        <p>In the digital era, Helvetica has remained highly influential. It became one of the core system fonts on early Apple computers and inspired the development of web-safe and screen-optimized versions such as Arial and later Helvetica Neue. Today, Helvetica continues to be a symbol of modernist design, representing efficiency, universality, and timelessness in both print and digital communication.</p>
+      </article>
+
+      <div class="specimen">
+  <h3>Helvetica Specimens</h3>
+  <p><strong>Regular:</strong></p>
+  <div class="alphabet">ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	  abcdefghijklmnopqrstuvwxyz<br>0123456789</div>
+  <div class="example">This is an example of regular Helventica lettering.</div>
+  <p><strong>Bold:</strong></p>
+  <div class="alphabet" style="font-weight:700;">ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	  abcdefghijklmnopqrstuvwxyz<br>0123456789</div>
+  <div class="example" style="font-weight:700;">This is an example of bold Helvetica lettering.</div>
+</div>
+    </section>
+
+    <section class="reverse">
+      <div class="specimen">
+  <h3>Helvetica in History</h3>
+
+  <div class="history-images" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem;">
+    <img src="links/mit.gif">
+    <img src="links/American Airlines.jpeg">
+    <img src="links/Hustwit.jpg">
+    <img src="links/Helvetica_Documentary_Typeroom1.jpg">
+  </div>
+</div>
+      <article>
+        <h2>Historic Use</h2>
+        <p>One of the most famous uses of Helvetica is in transportation and wayfinding systems. In the 1960s and 1970s, the New York City Transit Authority adopted Helvetica for subway signage, replacing older, inconsistent lettering systems. This shift dramatically improved legibility and set a new standard for public information design.</p>
+
+        <p>Helvetica also became a staple of corporate branding. American Airlines famously used Helvetica in its logo for over four decades, from 1968 to 2013, associating the airline with modernity and reliability. Similarly, companies like BMW, Target, and 3M relied on Helvetica to convey trust and neutrality.</p>
+
+        <p>In popular culture, Helvetica’s influence was documented in the 2007 film <em>Helvetica</em> by Gary Hustwit, which explored the typeface’s history, design philosophy, and cultural impact. The documentary helped renew interest in modernist typography and introduced a new generation of designers to the principles of Swiss design.</p>
+
+        <p>Despite the rise of expressive and experimental typefaces, Helvetica continues to be widely used in editorial design, user interfaces, and branding. Its enduring popularity demonstrates how a well-designed typeface can transcend trends and remain relevant across decades.</p>
+      </article>
+    </section>
+
+    <footer>
+      <h3>Sources</h3>
+      <ul>
+        <li>Müller-Brockmann, Josef. Grid Systems in Graphic Design, 1981.</li>
+        <li>Hustwit, Gary. Helvetica. Swiss Dots, 2007.</li>
+        <li>Bringhurst, Robert. <em>The Elements of Typographic Style</em>. Hartley &amp; Marks, 2012.</li>
+        <li>Denver Center Article on Helvetica’s History </li>
+      </ul>
+      <p>© 2026 Jackson Oliver</p>
+    </footer>
+  </main>
+</body>
+</html>
